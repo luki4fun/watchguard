@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield shape -->
+    <path
+        android:fillColor="#DC143C"
+        android:pathData="M54,20 L28,32 L28,56 C28,74 39,90 54,96 C69,90 80,74 80,56 L80,32 Z" />
+    <!-- Watch icon (circle) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,45 m-12,0 a12,12 0 1,1 24,0 a12,12 0 1,1 -24,0" />
+    <!-- Watch band top -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M49,33 L59,33 L59,38 L49,38 Z" />
+    <!-- Watch band bottom -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M49,52 L59,52 L59,57 L49,57 Z" />
+</vector>
